@@ -2,6 +2,15 @@
 
 Only the current version is offered for download.
 
+## 1.1.0 — 2026-11-19
+
+- Select multiple albums, artists, tracks and radio stations.
+- Reorder and save radio queues; find lyrics for songs on air.
+- Paste covers and artist photos from the clipboard.
+- Easier Nextcloud sign-in and clearer alerts when a source needs attention.
+- Better album recognition and library search, including albums with guest artists.
+- Fixes for offline storage cleanup, duplicate queue entries and playback after manual matching.
+
 ## 1.0.0 — 2026-11-09
 
 - First stable release of Muliber.
