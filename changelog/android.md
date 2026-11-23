@@ -2,6 +2,13 @@
 
 Only the current version is offered for download.
 
+## 1.2.0 — 2026-11-23
+
+- Improved recognition of albums, artists and individual tracks, with more reliable retries.
+- Better album covers from your music folders and easier folder access setup.
+- Clearer library progress, including why tasks are waiting and when they will resume.
+- Fixed first-run setup after reinstalling and scanning after music access is granted.
+
 ## 1.1.0 — 2026-11-19
 
 - Select multiple albums, artists, tracks and radio stations.
