@@ -2,6 +2,13 @@
 
 Only the current version is offered for download.
 
+## 1.2.1 — 2026-12-07
+
+- Improved album recognition and artist grouping, including reissues, bonus editions and DJ mixes.
+- Faster recognition, prioritizing recently played music, with more reliable retries.
+- More reliable album cover downloads and recovery of missing artwork.
+- Better tag and cover reading for MP3, M4A, Ogg and Opus files.
+
 ## 1.2.0 — 2026-11-23
 
 - Improved recognition of albums, artists and individual tracks, with more reliable retries.
