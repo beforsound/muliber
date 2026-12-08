@@ -2,6 +2,12 @@
 
 Only the current version is offered for download.
 
+## 1.2.2 — 2026-12-08
+
+- Clearer library update progress and album cover status.
+- Simplified recognition settings and clearer menu actions.
+- Small fixes to album details and visual transitions.
+
 ## 1.2.1 — 2026-12-07
 
 - Improved album recognition and artist grouping, including reissues, bonus editions and DJ mixes.
