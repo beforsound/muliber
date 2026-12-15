@@ -61,7 +61,9 @@ Muliber is now available on **[Google Play](https://play.google.com/store/apps/d
 
 Requires Android 10 or newer.
 
-No public APK has been published in this repository yet.
+[Download Android APKs](https://github.com/beforsound/muliber/releases/tag/android-v1.3.0) · [Android release history](changelog/android.md)
+
+Choose `arm64-v8a` for most phones, `armeabi-v7a` for 32-bit ARM Android, or `x86_64` for Intel/AMD Android. Choose `universal` if you are unsure. Only the current version is offered for download.
 
 ## Help and feedback
 
