@@ -2,6 +2,14 @@
 
 Only the current version is offered for download.
 
+## 1.3.0 — 2026-12-15
+
+- Added new metadata sources and automatic artist photos.
+- Faster library browsing and track switching, with improved artist name sorting.
+- Improved album and artist recognition, including compilations and collaborations.
+- More reliable scanning of music folders, including new subfolders.
+- Automatic library recovery if its database becomes damaged.
+
 ## 1.2.2 — 2026-12-08
 
 - Clearer library update progress and album cover status.
