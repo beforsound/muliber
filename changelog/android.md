@@ -2,6 +2,15 @@
 
 Only the current version is offered for download.
 
+## 1.4.0 — 2026-12-19
+
+- AIFF and WavPack now play, along with CAF, TTA, W64, and MKA audio.
+- Sync your favorites with Emby, Jellyfin, and Subsonic servers. Turn it on in the source settings.
+- Much faster search and artist filters in large libraries.
+- Music in folders you select is found even when Android doesn’t list it.
+- If a track can’t play because of its format, the player now says so.
+- Fixed format detection and tag reading for ALAC, Ogg, and WAV files.
+
 ## 1.3.0 — 2026-12-15
 
 - Added new metadata sources and automatic artist photos.
