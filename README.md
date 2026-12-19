@@ -37,15 +37,16 @@ Muliber is a music player for the collection you already have. Connect your stor
 
 Muliber organizes music into albums and artist pages using track metadata. It can find covers and lyrics while leaving your original files where they are. When a recording exists in multiple connected sources, Muliber presents it as one track and can use another available copy if a source drops out.
 
-## The first scan takes time
+## While your library is updating
 
-Your music plays right away, with names and covers from the files themselves. In the background, Muliber matches albums against the MusicBrainz catalog and downloads covers. Following MusicBrainz rules, it sends at most one request per second, so a large collection can take several hours, sometimes a day. Speed also depends on your connection and on whether the catalog and cover server respond.
+You can start listening as soon as the first albums appear. Tap **Library** at the top of the screen to see how many files are left to read. With recognition on, Muliber also looks up album details, covers, and artist photos in the background.
 
-While the spinner next to **Library** turns, there's nothing to fix by hand. If an album still has no exact match or cover afterwards, use **Fix details** or **Change cover** in its menu. [More in Help](https://muliber.com/en/help/library/#first-recognition)
+If an album is still mismatched after the update, open its **⋮** menu and choose **Find in catalog**. To pick a different image, choose **Change cover**. [Learn how music recognition works](https://muliber.com/en/help/recognition/)
 
 ## Listen the way you want
 
-- **Lossless and hi-res playback**, including FLAC.
+- **Lossless and hi-res playback**, including FLAC, AIFF, and WavPack. [Supported formats](https://muliber.com/en/help/formats/)
+- **Server favorites:** import favorites from Jellyfin, Emby, or Subsonic, or [sync changes both ways](https://muliber.com/en/help/media-servers/#favorites) when your server supports it.
 - **Equalizer, gapless albums, and crossfade.**
 - **Offline listening:** playback cache and saved copies of tracks or albums.
 - **Internet radio:** favorites, listening history, and current-song information when supplied by the station.
