@@ -2,6 +2,15 @@
 
 Only the current version is offered for download.
 
+## 1.4.1 — 2026-12-24
+
+A big speed update.
+
+• Music recognition is much faster and more accurate, with fewer duplicates and unidentified albums.
+• Covers show up sooner, without waiting for recognition to finish.
+• Library updates use less CPU.
+• Smoother tab switching, and your last track is there as soon as the app opens.
+
 ## 1.4.0 — 2026-12-19
 
 - AIFF and WavPack now play, along with CAF, TTA, W64, and MKA audio.
