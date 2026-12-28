@@ -2,6 +2,13 @@
 
 Only the current version is offered for download.
 
+## 1.5.0 — 2026-12-28
+
+• Added artist and album descriptions.
+• Added fast scrolling through long lists by letter and date.
+• Improved genre detection and filling of missing genres.
+• Fixed display of the full list of search results.
+
 ## 1.4.1 — 2026-12-24
 
 A big speed update.
